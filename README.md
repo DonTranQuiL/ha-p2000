@@ -21,6 +21,9 @@
   <a href="https://github.com/DonTranQuiL/ha-p2000/actions">
     <img src="https://img.shields.io/github/actions/workflow/status/DonTranQuiL/ha-p2000/hacs.yaml?style=for-the-badge&label=HACS%20VALIDATION&color=5dbb0f" alt="HACS Validation">
   </a>
+  <a href="https://github.com/DonTranQuiL/ha-p2000/actions/workflows/codeql.yml">
+    <img src="https://img.shields.io/github/actions/workflow/status/DonTranQuiL/ha-p2000/codeql.yml?style=for-the-badge&label=CodeQL" alt="CodeQL">
+  </a>
 
   <!-- Code Quality -->
   <a href="https://github.com/pre-commit/pre-commit">
@@ -232,6 +235,12 @@ Open **Settings → Devices & Services → P2000 Alarmfase1 → ⚙️ (Configur
 
 If you encounter issues, please check the existing issues on GitHub first, and if your problem isn't listed, feel free to open a new issue here:
 [https://github.com/DonTranQuiL/ha-p2000/issues](https://github.com/DonTranQuiL/ha-p2000/issues) 
+
+## Security & Privacy
+
+- **Automated security scanning:** Continuously scanned on every commit, pull request, and weekly schedule with [GitHub CodeQL](https://github.com/DonTranQuiL/ha-p2000/actions/workflows/codeql.yml) and **Dependabot** vulnerability alerts.
+- **No telemetry or tracking:** This integration does not collect analytics or phone home — it only communicates with its configured data source and your local Home Assistant instance.
+- **Responsible disclosure:** Private vulnerability reporting is enabled. See [SECURITY.md](https://github.com/DonTranQuiL/ha-p2000/security/policy) to report a security issue privately.
 
 ## Contributing
 
